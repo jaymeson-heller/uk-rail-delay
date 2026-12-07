@@ -1,0 +1,41 @@
+uk-rail-delay
+Copyright (c) 2026 Jaymeson Heller
+
+UK rail data attribution
+------------------------
+
+This package provides clients and models for data published by National Rail
+Enquiries and its data partners. It does not bundle a copy of the live feeds.
+Data accessed through these clients remains subject to the publisher's terms
+and to the licence that applies to the feed you use.
+
+Contains public sector information licensed under the Open Government Licence
+v3.0:
+https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+
+National Rail Enquiries:
+https://www.nationalrail.co.uk/
+
+Rail Data Marketplace:
+https://raildata.org.uk/
+
+Historical Service Performance (HSP) and Live Departure Boards Web Service
+(LDBWS) data are provided through National Rail Enquiries data services. The
+small station alias and coordinate tables in this package are derived from
+publicly published station information. Station and operator names remain the
+property of their respective owners.
+
+Trade marks and scheme names
+----------------------------
+
+"National Rail", "Delay Repay" and operator names are used descriptively. They
+are trade marks or scheme names of their respective owners. This project is
+not affiliated with, endorsed by or sponsored by National Rail, National Rail
+Enquiries, Rail Delivery Group or any train operating company.
+
+No warranty
+-----------
+
+The data services and scheme rules can change. This package is provided under
+the MIT licence without warranty. Verify delay, eligibility and compensation
+figures with the relevant operator before making a claim.

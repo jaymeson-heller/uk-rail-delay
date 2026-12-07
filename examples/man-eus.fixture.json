@@ -1,0 +1,41 @@
+{
+  "notes": "Synthetic HSP serviceDetails fixture. No live API call is made.",
+  "journey": {
+    "originCrs": "MAN",
+    "destinationCrs": "EUS",
+    "travelDate": "2026-11-14",
+    "scheduledDeparture": "10:15",
+    "scheduledArrival": "12:45",
+    "farePaidPence": 4250,
+    "tocCode": "VT"
+  },
+  "service": {
+    "serviceAttributesDetails": {
+      "rid": "202611147138870",
+      "toc_code": "VT",
+      "date_of_service": "2026-11-14",
+      "locations": [
+        {
+          "location": "MAN",
+          "gbtt_ptd": "1015",
+          "actual_td": "1018"
+        },
+        {
+          "location": "SPT",
+          "gbtt_pta": "1024",
+          "actual_ta": "1029"
+        },
+        {
+          "location": "CRE",
+          "gbtt_pta": "1055",
+          "actual_ta": "1104"
+        },
+        {
+          "location": "EUS",
+          "gbtt_pta": "1245",
+          "actual_ta": "1320"
+        }
+      ]
+    }
+  }
+}
